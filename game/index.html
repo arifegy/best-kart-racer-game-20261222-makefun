@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltwind Harbor Grand Prix — Kart Racing</title>
+<meta name="description" content="Top-down kart racing around a neon sunset harbor: drift, boost, bubble shields, confetti mines and seagull strikes over 3 laps against 7 rivals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Saltwind Harbor Grand Prix game canvas"></canvas>
+
+  <section id="menu" class="overlay">
+    <div class="card">
+      <p class="kicker">⚓ SALTWIND HARBOR CIRCUIT ⚓</p>
+      <h1>SALTWIND HARBOR<br><span>GRAND PRIX</span></h1>
+      <p class="tagline">8 karts · 3 laps · one neon sunset harbor.<br>
+      Drift for mini-turbo, grab <b>?</b> boxes, and mind the seagulls.</p>
+      <div class="diff-row" role="group" aria-label="Difficulty">
+        <button data-diff="cruise">🌅 Cruise<small>relaxed</small></button>
+        <button data-diff="grandprix" class="selected">🏁 Grand Prix<small>a fair fight</small></button>
+        <button data-diff="tempest">⛈ Tempest<small>storm-fast</small></button>
+      </div>
+      <button id="start-btn">▶ START RACE</button>
+      <div class="controls">
+        <div><kbd>W A S D</kbd> / <kbd>←↑↓→</kbd> drive</div>
+        <div><kbd>SHIFT</kbd> drift → release for mini-turbo</div>
+        <div><kbd>SPACE</kbd> / <kbd>E</kbd> use item · hold mouse = gas</div>
+        <div><kbd>P</kbd> pause · <kbd>R</kbd> restart · <kbd>M</kbd> mute</div>
+      </div>
+      <p class="items-line">≋ Tide Boost &nbsp;·&nbsp; ◍ Bubble Shield &nbsp;·&nbsp; ✸ Confetti Mine &nbsp;·&nbsp; 🕊 Seagull Swoop</p>
+      <p class="tip">Tip: the gravel shortcut past the lighthouse corner is shorter — but slow. Enter also starts.</p>
+    </div>
+  </section>
+
+  <section id="results" class="overlay hidden">
+    <div class="card">
+      <p class="kicker">🏁 SALTWIND HARBOR CIRCUIT</p>
+      <h1 id="result-title">🏆 HARBOR CHAMPION!</h1>
+      <p class="tagline" id="result-sub"></p>
+      <ol id="standings"></ol>
+      <div class="btn-row">
+        <button id="again-btn">↻ RACE AGAIN</button>
+        <button id="menu-btn" class="ghost">Menu</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
